@@ -146,13 +146,3 @@ http://localhost:8080/products
 
 **Thiruppathi A**
 
----
-
-If you want, I can also give:
-
-* 🔥 A more advanced industry-level README
-* 📦 README with badges
-* 🚀 Deployment-ready README
-* 📊 README with screenshots section formatted properly
-
-Tell me which level you want.

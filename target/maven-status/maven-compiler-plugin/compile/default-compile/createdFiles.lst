@@ -1,0 +1,4 @@
+com\kce\entity\Product.class
+com\kce\dao\ProductDAO.class
+com\kce\servlets\ProductServlet.class
+com\kce\util\HibernateUtil.class
